@@ -1,0 +1,36 @@
+{
+  "base": {
+    "examples": 220,
+    "field_f1": 0.5073,
+    "field_precision": 0.4122,
+    "field_recall": 0.6593,
+    "exact_match": 0.0045,
+    "per_field_f1": {
+      "intent": 0.4136,
+      "sentiment": 0.6909,
+      "order_id": 0.6027,
+      "product_name": 0.4,
+      "city": 0.3971,
+      "amount_inr": 0.4739
+    },
+    "valid_json": 1.0,
+    "schema_valid": 0.2045
+  },
+  "finetuned": {
+    "examples": 220,
+    "field_f1": 0.8851,
+    "field_precision": 0.8862,
+    "field_recall": 0.884,
+    "exact_match": 0.6636,
+    "per_field_f1": {
+      "intent": 0.9,
+      "sentiment": 0.8409,
+      "order_id": 0.8207,
+      "product_name": 0.91,
+      "city": 0.9643,
+      "amount_inr": 1.0
+    },
+    "valid_json": 1.0,
+    "schema_valid": 1.0
+  }
+}

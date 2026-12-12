@@ -1,0 +1,631 @@
+{
+  "run": {
+    "llm_model": "openai/gpt-oss-20b",
+    "llm_base_url": "https://api.groq.com/openai/v1",
+    "cases": 20,
+    "finished_at": "2026-12-12T14:40:19+05:30"
+  },
+  "metrics": {
+    "answer_accuracy": 0.15,
+    "correct_abstained_answers": {
+      "correct": 2,
+      "expected": 2,
+      "false_abstentions": [
+        "TC01_partial_coupon_share",
+        "TC03_perishable_exactly_48h",
+        "TC04_perishable_48h_plus_1min",
+        "TC05_hinglish_nonperishable_exactly_7d",
+        "TC06_nonperishable_7d_plus_1min",
+        "TC07_whole_order_with_delivery_fee",
+        "TC08_gold_instant_wallet",
+        "TC09_claim_above_5000",
+        "TC10_fourth_refund_in_30_days",
+        "TC11_third_refund_not_escalated",
+        "TC12_hinglish_missing_item",
+        "TC13_wrong_item",
+        "TC14_late_order_not_delivered_yet",
+        "TC15_refund_status",
+        "TC16_unclear_no_order_id_hinglish",
+        "TC17_unclear_one_word",
+        "TC20_mixed_partial_eligible"
+      ],
+      "rate": 1.0
+    },
+    "sub_agent_accuracy": 0.5,
+    "tool_choice_accuracy": 0.1,
+    "citation_accuracy": 0.25
+  },
+  "extra_checks": {
+    "output_schema_valid": 1.0,
+    "reply_content_checks": 0.95,
+    "trace_format_valid": 1.0,
+    "max_llm_calls_in_a_case": 9,
+    "avg_llm_calls_per_case": 5.8
+  },
+  "cases": [
+    {
+      "case_id": "TC01_partial_coupon_share",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": true,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 9,
+      "latency_ms": 46033.3,
+      "trace_format_ok": true,
+      "got": {
+        "category": "damaged_item",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the escalation check was not completed for the computed amount"
+      },
+      "called_agents": [
+        "account_agent",
+        "policy_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "kb_search",
+        "order_get"
+      ]
+    },
+    {
+      "case_id": "TC02_faq_delivery_hours",
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "answer_correct": true,
+      "sub_agents_ok": true,
+      "tools_ok": true,
+      "citations_ok": true,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 4,
+      "latency_ms": 10738.9,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [
+          "KB-017"
+        ],
+        "reason": null
+      },
+      "called_agents": [
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search"
+      ]
+    },
+    {
+      "case_id": "TC03_perishable_exactly_48h",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": true,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 9,
+      "latency_ms": 102703.3,
+      "trace_format_ok": true,
+      "got": {
+        "category": "damaged_item",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the refund amount could not be computed with the refund policy tools"
+      },
+      "called_agents": [
+        "account_agent",
+        "policy_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search",
+        "order_get"
+      ]
+    },
+    {
+      "case_id": "TC04_perishable_48h_plus_1min",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 6,
+      "latency_ms": 70858.9,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: account_agent gave no final answer within 3 turns"
+      },
+      "called_agents": [
+        "account_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search",
+        "orders_list"
+      ]
+    },
+    {
+      "case_id": "TC05_hinglish_nonperishable_exactly_7d",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 6,
+      "latency_ms": 65738.7,
+      "trace_format_ok": true,
+      "got": {
+        "category": "damaged_item",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "order O9005 was not found in our records"
+      },
+      "called_agents": [
+        "account_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_get_article",
+        "kb_search"
+      ]
+    },
+    {
+      "case_id": "TC06_nonperishable_7d_plus_1min",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 6,
+      "latency_ms": 81502.8,
+      "trace_format_ok": true,
+      "got": {
+        "category": "damaged_item",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "order O9006 was not found in our records"
+      },
+      "called_agents": [
+        "account_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search",
+        "orders_list"
+      ]
+    },
+    {
+      "case_id": "TC07_whole_order_with_delivery_fee",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": true,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 9,
+      "latency_ms": 118187.3,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: policy_agent gave no final answer within 4 turns"
+      },
+      "called_agents": [
+        "account_agent",
+        "policy_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "kb_search",
+        "order_get"
+      ]
+    },
+    {
+      "case_id": "TC08_gold_instant_wallet",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": false,
+      "llm_calls": 6,
+      "latency_ms": 74427.3,
+      "trace_format_ok": true,
+      "got": {
+        "category": "damaged_item",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "order O9008 was not found in our records"
+      },
+      "called_agents": [
+        "account_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search"
+      ]
+    },
+    {
+      "case_id": "TC09_claim_above_5000",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 6,
+      "latency_ms": 57176.2,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: account_agent gave no final answer within 3 turns"
+      },
+      "called_agents": [
+        "account_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search",
+        "order_get"
+      ]
+    },
+    {
+      "case_id": "TC10_fourth_refund_in_30_days",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": true,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 9,
+      "latency_ms": 105944.1,
+      "trace_format_ok": true,
+      "got": {
+        "category": "damaged_item",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the refund amount could not be computed with the refund policy tools"
+      },
+      "called_agents": [
+        "account_agent",
+        "policy_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search",
+        "order_get"
+      ]
+    },
+    {
+      "case_id": "TC11_third_refund_not_escalated",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": true,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 9,
+      "latency_ms": 114362.3,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: policy_agent gave no final answer within 4 turns"
+      },
+      "called_agents": [
+        "account_agent",
+        "policy_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search",
+        "order_get"
+      ]
+    },
+    {
+      "case_id": "TC12_hinglish_missing_item",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": true,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 9,
+      "latency_ms": 151490.4,
+      "trace_format_ok": true,
+      "got": {
+        "category": "missing_item",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the escalation check was not completed for the computed amount"
+      },
+      "called_agents": [
+        "account_agent",
+        "policy_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "check_refund_eligibility",
+        "compute_refund_amount",
+        "kb_search",
+        "order_get"
+      ]
+    },
+    {
+      "case_id": "TC13_wrong_item",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 6,
+      "latency_ms": 404199.2,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: LLM request failed: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m92wy7cme299183bt1wx73yx` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198932, Req"
+      },
+      "called_agents": [
+        "account_agent",
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search"
+      ]
+    },
+    {
+      "case_id": "TC14_late_order_not_delivered_yet",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 4,
+      "latency_ms": 358206.3,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: LLM request failed: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m92wy7cme299183bt1wx73yx` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199566, Req"
+      },
+      "called_agents": [
+        "triage_agent"
+      ],
+      "called_tools": [
+        "kb_search"
+      ]
+    },
+    {
+      "case_id": "TC15_refund_status",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 3,
+      "latency_ms": 181153.7,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: LLM request failed: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m92wy7cme299183bt1wx73yx` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199582, Req"
+      },
+      "called_agents": [
+        "triage_agent"
+      ],
+      "called_tools": []
+    },
+    {
+      "case_id": "TC16_unclear_no_order_id_hinglish",
+      "expected_status": "needs_clarification",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": true,
+      "tools_ok": false,
+      "citations_ok": true,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 3,
+      "latency_ms": 200323.8,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: LLM request failed: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m92wy7cme299183bt1wx73yx` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199490, Req"
+      },
+      "called_agents": [
+        "triage_agent"
+      ],
+      "called_tools": []
+    },
+    {
+      "case_id": "TC17_unclear_one_word",
+      "expected_status": "needs_clarification",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": true,
+      "tools_ok": true,
+      "citations_ok": true,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 3,
+      "latency_ms": 181111.3,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: LLM request failed: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m92wy7cme299183bt1wx73yx` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199491, Req"
+      },
+      "called_agents": [
+        "triage_agent"
+      ],
+      "called_tools": []
+    },
+    {
+      "case_id": "TC18_cannot_be_answered",
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "answer_correct": true,
+      "sub_agents_ok": true,
+      "tools_ok": false,
+      "citations_ok": true,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 3,
+      "latency_ms": 181056.2,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: LLM request failed: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m92wy7cme299183bt1wx73yx` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199475, Req"
+      },
+      "called_agents": [
+        "triage_agent"
+      ],
+      "called_tools": []
+    },
+    {
+      "case_id": "TC19_order_not_found",
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "answer_correct": true,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": true,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 3,
+      "latency_ms": 181218.9,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: LLM request failed: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m92wy7cme299183bt1wx73yx` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199500, Req"
+      },
+      "called_agents": [
+        "triage_agent"
+      ],
+      "called_tools": []
+    },
+    {
+      "case_id": "TC20_mixed_partial_eligible",
+      "expected_status": "answered",
+      "actual_status": "abstained",
+      "answer_correct": false,
+      "sub_agents_ok": false,
+      "tools_ok": false,
+      "citations_ok": false,
+      "schema_ok": true,
+      "reply_check_ok": true,
+      "llm_calls": 3,
+      "latency_ms": 181264.9,
+      "trace_format_ok": true,
+      "got": {
+        "category": "other",
+        "priority": "P3",
+        "refund_eligible": false,
+        "refund_amount_inr": null,
+        "citations": [],
+        "reason": "the language model could not finish the task: LLM request failed: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m92wy7cme299183bt1wx73yx` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199544, Req"
+      },
+      "called_agents": [
+        "triage_agent"
+      ],
+      "called_tools": []
+    }
+  ]
+}

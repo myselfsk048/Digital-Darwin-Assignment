@@ -1,0 +1,220 @@
+{"id": "test-0001", "output": {"intent": "other", "sentiment": "negative", "order_id": "123456", "product_name": "Bread", "city": "Mumbai", "amount_inr": 100}}
+{"id": "test-0002", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2026-66075", "product_name": "Order", "city": "Delhi", "amount_inr": 1615}}
+{"id": "test-0003", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD-74531", "product_name": "tomatoes", "city": "INDIA", "amount_inr": 74531}}
+{"id": "test-0004", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "O11683", "product_name": "kele", "city": "Ranchi", "amount_inr": 11683}}
+{"id": "test-0005", "output": {"intent": "other", "sentiment": "positive", "order_id": "N/A", "product_name": "vegetables", "city": "india", "amount_inr": 1200}}
+{"id": "test-0006", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM073923", "product_name": "breakfast", "city": "Delhi", "amount_inr": 1200}}
+{"id": "test-0007", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "OD8346691", "product_name": "dinner", "city": "Delhi", "amount_inr": 120000}}
+{"id": "test-0008", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": 0}}
+{"id": "test-0009", "output": {"intent": "other", "sentiment": "negative", "order_id": "3", "product_name": "3 saal", "city": "Main", "amount_inr": 1000}}
+{"id": "test-0010", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "SM038849", "product_name": "Nescafe coffee", "city": "Noida", "amount_inr": 123456}}
+{"id": "test-0011", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara ORD-32001", "product_name": "mustard oil", "city": "Pimpri-Chinchwad", "amount_inr": 30000}}
+{"id": "test-0012", "output": {"intent": "other", "sentiment": "negative", "order_id": "123456", "product_name": "ice cream tub", "city": "Pune", "amount_inr": 1200}}
+{"id": "test-0013", "output": {"intent": "refund_status", "sentiment": "positive", "order_id": "SM-2025-14592", "product_name": "ice cream tub", "city": "india", "amount_inr": 795}}
+{"id": "test-0014", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "SM035712", "product_name": "cheeni", "city": "Delhi", "amount_inr": 1200}}
+{"id": "test-0015", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "5", "product_name": "mummy papa", "city": "Surat", "amount_inr": 5}}
+{"id": "test-0016", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "OD3274137", "product_name": "Dove soap", "city": "Mumbai", "amount_inr": 1200}}
+{"id": "test-0017", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara O17922", "product_name": "lunch", "city": "Maine", "amount_inr": 3000}}
+{"id": "test-0018", "output": {"intent": "other", "sentiment": "positive", "order_id": "order_12345", "product_name": "Bread", "city": "New Delhi", "amount_inr": 150}}
+{"id": "test-0019", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD7246041", "product_name": "poha", "city": "Ahmedabad", "amount_inr": 4420}}
+{"id": "test-0020", "output": {"intent": "other", "sentiment": "negative", "order_id": "172", "product_name": "order", "city": "mumbai", "amount_inr": 172}}
+{"id": "test-0021", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2025-8644", "product_name": "flat in Aurangabad", "city": "Aurangabad", "amount_inr": 1335}}
+{"id": "test-0022", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "N/A", "product_name": "Dove soap", "city": "Delhi", "amount_inr": 232}}
+{"id": "test-0023", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "OD1230621", "product_name": "Amul butter", "city": "India", "amount_inr": 123456}}
+{"id": "test-0024", "output": {"intent": "other", "sentiment": "positive", "order_id": "4669478", "product_name": "banana", "city": "pune", "amount_inr": 5000}}
+{"id": "test-0025", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "Zara O62501", "product_name": "Mother Dairy curd", "city": "Noida", "amount_inr": 248}}
+{"id": "test-0026", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "ORD-9884", "product_name": "Mera order id ORD-9884 hai.", "city": "Mera order id ORD-9884 hai.", "amount_inr": 9884}}
+{"id": "test-0027", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": 0}}
+{"id": "test-0028", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD-30771", "product_name": "mustard oil", "city": "Coimbatore", "amount_inr": 5761}}
+{"id": "test-0029", "output": {"intent": "other", "sentiment": "negative", "order_id": "1956", "product_name": "Tata Tea Gold", "city": "Delhi", "amount_inr": 1956}}
+{"id": "test-0030", "output": {"intent": "other", "sentiment": "negative", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": null}}
+{"id": "test-0031", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "ORD-94249", "product_name": "unknown", "city": "unknown", "amount_inr": 94249}}
+{"id": "test-0032", "output": {"intent": "other", "sentiment": "positive", "order_id": "N/A", "product_name": "N/A", "city": "Patna", "amount_inr": 0}}
+{"id": "test-0033", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara O97396", "product_name": "chutti", "city": "Maine", "amount_inr": 86}}
+{"id": "test-0034", "output": {"intent": "other", "sentiment": "negative", "order_id": "252", "product_name": "Grocery item", "city": "Chandigarh", "amount_inr": 252}}
+{"id": "test-0035", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "O45655", "product_name": "bag", "city": "India", "amount_inr": 45500}}
+{"id": "test-0036", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "O58246", "product_name": "Tata Tea Gold", "city": "Unknown", "amount_inr": 58246}}
+{"id": "test-0037", "output": {"intent": "other", "sentiment": "negative", "order_id": "674", "product_name": "Zara SM053956", "city": "Mumbai", "amount_inr": 674}}
+{"id": "test-0038", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD3381225", "product_name": "breakfast", "city": "unknown", "amount_inr": 0}}
+{"id": "test-0039", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "OD2567359", "product_name": "ice cream tub", "city": "Maine", "amount_inr": 1000}}
+{"id": "test-0040", "output": {"intent": "other", "sentiment": "positive", "order_id": "order_12345", "product_name": "Bread", "city": "Delhi", "amount_inr": 100}}
+{"id": "test-0041", "output": {"intent": "other", "sentiment": "negative", "order_id": "O48287", "product_name": "Lunch Break", "city": "Gurugram", "amount_inr": 1200}}
+{"id": "test-0042", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara OD3472379", "product_name": "banana", "city": "Bachche subah", "amount_inr": 4521}}
+{"id": "test-0043", "output": {"intent": "other", "sentiment": "negative", "order_id": "O76441", "product_name": "bag", "city": "Delhi", "amount_inr": 295250}}
+{"id": "test-0044", "output": {"intent": "other", "sentiment": "negative", "order_id": "N/A", "product_name": "Bachche subah", "city": "N/A", "amount_inr": 0}}
+{"id": "test-0045", "output": {"intent": "other", "sentiment": "negative", "order_id": "O61550", "product_name": "Maine raat", "city": "Maine", "amount_inr": 0}}
+{"id": "test-0046", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "SM081323", "product_name": "Amul butter", "city": "Delhi", "amount_inr": 75}}
+{"id": "test-0047", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "SM022724", "product_name": "lunch break", "city": "Maine", "amount_inr": 5}}
+{"id": "test-0048", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD4709512", "product_name": "OD4709512", "city": "Chennai", "amount_inr": 120000}}
+{"id": "test-0049", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara O75462", "product_name": "aloo", "city": "Bachche subah", "amount_inr": 30000}}
+{"id": "test-0050", "output": {"intent": "other", "sentiment": "negative", "order_id": "960", "product_name": "Aata", "city": "Unknown", "amount_inr": 960}}
+{"id": "test-0051", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "SM-2025-56942", "product_name": "Ice Cream Tub", "city": "Delhi", "amount_inr": 155}}
+{"id": "test-0052", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "N12345", "product_name": "Bread", "city": "Ranchi", "amount_inr": 1500}}
+{"id": "test-0053", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "SM-2025-25481", "product_name": "special dinner", "city": "india", "amount_inr": 1467}}
+{"id": "test-0054", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "866", "product_name": "order", "city": "india", "amount_inr": 866}}
+{"id": "test-0055", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "galti se place ho gaya tha", "product_name": "mere mummy papa", "city": "bujurg", "amount_inr": 98920}}
+{"id": "test-0056", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM045708", "product_name": "Delivery", "city": "Delhi", "amount_inr": 1200}}
+{"id": "test-0057", "output": {"intent": "other", "sentiment": "negative", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": null}}
+{"id": "test-0058", "output": {"intent": "refund_status", "sentiment": "neutral", "order_id": "ORD-64685", "product_name": "Unknown", "city": "Unknown", "amount_inr": 947}}
+{"id": "test-0059", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "NAGPUR", "product_name": "Lays chips", "city": "Nagpur", "amount_inr": 1200}}
+{"id": "test-0060", "output": {"intent": "other", "sentiment": "negative", "order_id": "O78248", "product_name": "saaman", "city": "Hyderabad", "amount_inr": 8}}
+{"id": "test-0061", "output": {"intent": "other", "sentiment": "negative", "order_id": "O96819", "product_name": "unknown", "city": "unknown", "amount_inr": 9000}}
+{"id": "test-0062", "output": {"intent": "other", "sentiment": "negative", "order_id": "734", "product_name": "Mujhse ₹ 734 charge kiye gaye", "city": "Main ghar", "amount_inr": 734}}
+{"id": "test-0063", "output": {"intent": "cancel_order", "sentiment": "neutral", "order_id": "ORD-31840", "product_name": "ORDERING FROM THANE", "city": "Thane", "amount_inr": 0}}
+{"id": "test-0064", "output": {"intent": "other", "sentiment": "positive", "order_id": "NULL", "product_name": "NULL", "city": "NULL", "amount_inr": null}}
+{"id": "test-0065", "output": {"intent": "other", "sentiment": "negative", "order_id": "O57072", "product_name": "groceries", "city": "home", "amount_inr": 57072}}
+{"id": "test-0066", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD2684417", "product_name": "poha", "city": "Delhi", "amount_inr": 1200}}
+{"id": "test-0067", "output": {"intent": "other", "sentiment": "negative", "order_id": "12345", "product_name": "mustard oil", "city": "Mumbai", "amount_inr": 1200}}
+{"id": "test-0068", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "N/A", "product_name": "onions 2kg", "city": "Delhi", "amount_inr": 1000}}
+{"id": "test-0069", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-37067", "product_name": "grocery item", "city": "india", "amount_inr": 85}}
+{"id": "test-0070", "output": {"intent": "other", "sentiment": "negative", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": 660}}
+{"id": "test-0071", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "SM029536", "product_name": "Parle-G biscuits", "city": "Pimpri-Chinchwad", "amount_inr": 90099}}
+{"id": "test-0072", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara ORD-5061", "product_name": "Navi Mumbai", "city": "Mumbai", "amount_inr": 5061}}
+{"id": "test-0073", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "SM058679", "product_name": "groceries", "city": "Kolhapur", "amount_inr": 12000}}
+{"id": "test-0074", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara OD4068626", "product_name": "Tata Tea Gold bag", "city": "Maine", "amount_inr": 1200}}
+{"id": "test-0075", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "SM060280", "product_name": "Fortune sunflower oil", "city": "Pimpri-Chinchwad", "amount_inr": 0}}
+{"id": "test-0076", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM038309", "product_name": "paneer", "city": "Delhi", "amount_inr": 817}}
+{"id": "test-0077", "output": {"intent": "other", "sentiment": "negative", "order_id": "5903", "product_name": "Unknown", "city": "Unknown", "amount_inr": 5903}}
+{"id": "test-0078", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "O91317", "product_name": "unknown", "city": "unknown", "amount_inr": 30275}}
+{"id": "test-0079", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "O76938", "product_name": "2 packets", "city": "Indore", "amount_inr": 1000}}
+{"id": "test-0080", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD7612893", "product_name": "doodh ka packet", "city": "india", "amount_inr": 471}}
+{"id": "test-0081", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2025-41667", "product_name": "Vim bar", "city": "Unknown", "amount_inr": 41667}}
+{"id": "test-0082", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara OD9672152", "product_name": "Sharm", "city": "Delhi", "amount_inr": 3847}}
+{"id": "test-0083", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2025-50295", "product_name": "order", "city": "unknown", "amount_inr": 50295}}
+{"id": "test-0084", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "O3645", "product_name": "bag", "city": "india", "amount_inr": 1200}}
+{"id": "test-0085", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": 390}}
+{"id": "test-0086", "output": {"intent": "other", "sentiment": "negative", "order_id": "123456", "product_name": "special dinner", "city": "New Delhi", "amount_inr": 1036}}
+{"id": "test-0087", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara SM-2026-75907", "product_name": "Zara SM-2026-75907", "city": "Ranchi", "amount_inr": 5566}}
+{"id": "test-0088", "output": {"intent": "other", "sentiment": "neutral", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": null}}
+{"id": "test-0089", "output": {"intent": "refund_status", "sentiment": "neutral", "order_id": "SM082556", "product_name": "ice cream tub", "city": "india", "amount_inr": 0}}
+{"id": "test-0090", "output": {"intent": "other", "sentiment": "negative", "order_id": "12345", "product_name": "cheez", "city": "Mumbai", "amount_inr": 120}}
+{"id": "test-0091", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "O63548", "product_name": "Mother Dairy curd", "city": "Chandigarh", "amount_inr": 120000}}
+{"id": "test-0092", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "O68751", "product_name": "brown bread ki jagah dusra variant", "city": "Maine", "amount_inr": 5}}
+{"id": "test-0093", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM089438", "product_name": "SM089438", "city": "Delhi", "amount_inr": 123456}}
+{"id": "test-0094", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "4195", "product_name": "4195", "city": "India", "amount_inr": 4195}}
+{"id": "test-0095", "output": {"intent": "cancel_order", "sentiment": "neutral", "order_id": "ORD-2460", "product_name": "order", "city": "home", "amount_inr": 0}}
+{"id": "test-0096", "output": {"intent": "other", "sentiment": "negative", "order_id": "Mere mummy papa bujurg hain aur isi delivery par nirbhar hain", "product_name": "mummy papa", "city": "bujurg", "amount_inr": 0}}
+{"id": "test-0097", "output": {"intent": "other", "sentiment": "negative", "order_id": "Noida-6-8", "product_name": "slot", "city": "Maine", "amount_inr": 100000}}
+{"id": "test-0098", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "ORD-87755", "product_name": "Dettol handwash", "city": "Mumbai", "amount_inr": 87755}}
+{"id": "test-0099", "output": {"intent": "other", "sentiment": "negative", "order_id": "123456", "product_name": "farm eggs", "city": "Raipur", "amount_inr": 1027}}
+{"id": "test-0100", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara ORD-1244", "product_name": "Zara", "city": "Main", "amount_inr": 376}}
+{"id": "test-0101", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara O32741", "product_name": "Zara O32741", "city": "Maine", "amount_inr": 8}}
+{"id": "test-0102", "output": {"intent": "other", "sentiment": "negative", "order_id": "ORD-71401", "product_name": "paneer", "city": "unknown", "amount_inr": 500}}
+{"id": "test-0103", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2026-19409", "product_name": "Bag", "city": "Mumbai", "amount_inr": 19409}}
+{"id": "test-0104", "output": {"intent": "other", "sentiment": "negative", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": 0}}
+{"id": "test-0105", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "5", "product_name": "ghanta", "city": "Kochi", "amount_inr": 5}}
+{"id": "test-0106", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "O4325", "product_name": "main kaafi time se aapse order kar raha hoon aur aam taur par sab theek rehta hai!!", "city": "line", "amount_inr": 123456}}
+{"id": "test-0107", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD-49478", "product_name": "Parle-G biscuits", "city": "Unknown", "amount_inr": 49478}}
+{"id": "test-0108", "output": {"intent": "other", "sentiment": "negative", "order_id": "Navi Mumbai", "product_name": "poha ki jagah doosra brand", "city": "Navi Mumbai", "amount_inr": 1200}}
+{"id": "test-0109", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "N/A", "product_name": "AATA", "city": "Delhi", "amount_inr": 2023}}
+{"id": "test-0110", "output": {"intent": "other", "sentiment": "negative", "order_id": "123456", "product_name": "chutti", "city": "Mumbai", "amount_inr": 273}}
+{"id": "test-0111", "output": {"intent": "other", "sentiment": "negative", "order_id": "57680", "product_name": "Zara SM-2026-57680", "city": "Patna", "amount_inr": 3188}}
+{"id": "test-0112", "output": {"intent": "other", "sentiment": "negative", "order_id": "5640", "product_name": "banana", "city": "main ghar", "amount_inr": 5640}}
+{"id": "test-0113", "output": {"intent": "late_delivery", "sentiment": "negative", "order_id": "Zara SM-2025-17107", "product_name": "Zara SM-2025-17107", "city": "Delhi", "amount_inr": 17107}}
+{"id": "test-0114", "output": {"intent": "other", "sentiment": "positive", "order_id": "O74250", "product_name": "banana", "city": "kashmir", "amount_inr": 74250}}
+{"id": "test-0115", "output": {"intent": "other", "sentiment": "negative", "order_id": "ORD-85970", "product_name": "Amul Taaza milk", "city": "Mumbai", "amount_inr": 1200}}
+{"id": "test-0116", "output": {"intent": "other", "sentiment": "negative", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": null}}
+{"id": "test-0117", "output": {"intent": "other", "sentiment": "negative", "order_id": "398", "product_name": "roder", "city": "unknown", "amount_inr": 398}}
+{"id": "test-0118", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "Zara OD4704894", "product_name": "Zara OD4704894", "city": "Mumbai", "amount_inr": 636950}}
+{"id": "test-0119", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "97194", "product_name": "banana", "city": "mumbai", "amount_inr": 94}}
+{"id": "test-0120", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "123456", "product_name": "Mummy Papa", "city": "Pune", "amount_inr": 1050}}
+{"id": "test-0121", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD-83918", "product_name": "Bilkul", "city": "Mumbai", "amount_inr": 363}}
+{"id": "test-0122", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "5", "product_name": "Kripya", "city": "Mumbai", "amount_inr": 4690.75}}
+{"id": "test-0123", "output": {"intent": "other", "sentiment": "negative", "order_id": "ORD-14476", "product_name": "farm eggs", "city": "line", "amount_inr": 2500}}
+{"id": "test-0124", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "N/A", "product_name": "not sooji", "city": "India", "amount_inr": 4780}}
+{"id": "test-0125", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "99457", "product_name": "Zara O99457", "city": "Lucknow", "amount_inr": 131}}
+{"id": "test-0126", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "NULL", "product_name": "NULL", "city": "NULL", "amount_inr": 5506}}
+{"id": "test-0127", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "ORD-59286", "product_name": "grocery item", "city": "india", "amount_inr": 0}}
+{"id": "test-0128", "output": {"intent": "other", "sentiment": "positive", "order_id": "NULL", "product_name": "NULL", "city": "Coimbatore", "amount_inr": null}}
+{"id": "test-0129", "output": {"intent": "other", "sentiment": "positive", "order_id": "OD7839120", "product_name": "chawal", "city": "unknown", "amount_inr": 0}}
+{"id": "test-0130", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD-88893", "product_name": "order", "city": "india", "amount_inr": 100000}}
+{"id": "test-0131", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2025-24876", "product_name": "chhutti", "city": "Delhi", "amount_inr": 24876}}
+{"id": "test-0132", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2026-3194", "product_name": "Basmati rice", "city": "Mumbai", "amount_inr": 3194}}
+{"id": "test-0133", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "SM028336", "product_name": "bag", "city": "Unknown", "amount_inr": 0}}
+{"id": "test-0134", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "OD8123713", "product_name": "order", "city": "Delhi", "amount_inr": 8123713}}
+{"id": "test-0135", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "ORD-42133", "product_name": "Raipur", "city": "Raipur", "amount_inr": 100000}}
+{"id": "test-0136", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": 0}}
+{"id": "test-0137", "output": {"intent": "other", "sentiment": "positive", "order_id": "OD3569388", "product_name": "Dettol handwash", "city": "subah", "amount_inr": 68}}
+{"id": "test-0138", "output": {"intent": "other", "sentiment": "positive", "order_id": "OD6928530", "product_name": "Surf Excel detergent", "city": "New Delhi", "amount_inr": 1200}}
+{"id": "test-0139", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2026-69973", "product_name": "Colgate toothpaste", "city": "Mumbai", "amount_inr": 69973}}
+{"id": "test-0140", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "order_12345", "product_name": "Kissan ketchup", "city": "Hyderabad", "amount_inr": 1200}}
+{"id": "test-0141", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "SM-2026-15009", "product_name": "Unknown", "city": "Unknown", "amount_inr": 6231}}
+{"id": "test-0142", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-1101", "product_name": "Order number: ORD-1101", "city": "ORD-1101", "amount_inr": 284}}
+{"id": "test-0143", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "OD8807848", "product_name": "Raipur", "city": "Raipur", "amount_inr": 3174}}
+{"id": "test-0144", "output": {"intent": "other", "sentiment": "negative", "order_id": "123456", "product_name": "Mujhe jaanna tha ki kya aapke paas free deliveryw ala membership plan hai", "city": "Mujhe jaanna tha ki kya aapke paas free deliveryw ala membership plan hai", "amount_inr": 5000}}
+{"id": "test-0145", "output": {"intent": "other", "sentiment": "neutral", "order_id": "NAGPUR-3456", "product_name": "Bread", "city": "Nagpur", "amount_inr": 1200}}
+{"id": "test-0146", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2025-54981", "product_name": "item", "city": "subah", "amount_inr": 54981}}
+{"id": "test-0147", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "SM046572", "product_name": "Ordering from Lucknow", "city": "Lucknow", "amount_inr": 0}}
+{"id": "test-0148", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara SM087017", "product_name": "Zara SM087017", "city": "Mere mummy papa", "amount_inr": 1700}}
+{"id": "test-0149", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "N/A", "product_name": "Pimpri-Chinchwad", "city": "Pimpri-Chinchwad", "amount_inr": 100000}}
+{"id": "test-0150", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-61124", "product_name": "Wheat", "city": "Hyderabad", "amount_inr": 3605}}
+{"id": "test-0151", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara SM003492", "product_name": "chutti", "city": "Maine", "amount_inr": 1048}}
+{"id": "test-0152", "output": {"intent": "other", "sentiment": "neutral", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": null}}
+{"id": "test-0153", "output": {"intent": "other", "sentiment": "negative", "order_id": "N/A", "product_name": "Colgate toothpaste", "city": "Ahmedabad", "amount_inr": 1000}}
+{"id": "test-0154", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD5503471", "product_name": "Colgate toothpaste", "city": "Mere", "amount_inr": 5503471}}
+{"id": "test-0155", "output": {"intent": "missing_item", "sentiment": "negative", "order_id": "OD2949474", "product_name": "Dhaniya", "city": "Unknown", "amount_inr": 0}}
+{"id": "test-0156", "output": {"intent": "other", "sentiment": "positive", "order_id": "ORD-55162", "product_name": "Maine Dove soap", "city": "Mumbai", "amount_inr": 55162}}
+{"id": "test-0157", "output": {"intent": "refund_status", "sentiment": "positive", "order_id": "Zara OD8241749", "product_name": "groceries", "city": "mujhe", "amount_inr": 776}}
+{"id": "test-0158", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara SM027533", "product_name": "paneer", "city": "Jaipur", "amount_inr": 110}}
+{"id": "test-0159", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "SM-2025-77266", "product_name": "Maggi noodles", "city": "Delhi", "amount_inr": 77266}}
+{"id": "test-0160", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "2025-36984", "product_name": "groceries", "city": "Main", "amount_inr": 12000}}
+{"id": "test-0161", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "ORD-77911", "product_name": "not acceptable at all", "city": "your city", "amount_inr": null}}
+{"id": "test-0162", "output": {"intent": "other", "sentiment": "negative", "order_id": "123456", "product_name": "Baat Fortune sunflower oil", "city": "Pichhle", "amount_inr": 123456}}
+{"id": "test-0163", "output": {"intent": "other", "sentiment": "negative", "order_id": "order_12345", "product_name": "poha", "city": "Jaipur", "amount_inr": 1200}}
+{"id": "test-0164", "output": {"intent": "refund_status", "sentiment": "positive", "order_id": "OD2880596", "product_name": "unknown", "city": "unknown", "amount_inr": 14599}}
+{"id": "test-0165", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM085369", "product_name": "unknown", "city": "Raipur", "amount_inr": 0}}
+{"id": "test-0166", "output": {"intent": "other", "sentiment": "negative", "order_id": "90513", "product_name": "Zara SM-2025-90513", "city": "Delhi", "amount_inr": 5649}}
+{"id": "test-0167", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-79884", "product_name": "Ordering from Nashik", "city": "Nashik", "amount_inr": 79884}}
+{"id": "test-0168", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM047883", "product_name": "flat in Patna", "city": "Patna", "amount_inr": 0}}
+{"id": "test-0169", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2025-76132", "product_name": "Poori", "city": "Mumbai", "amount_inr": 76132}}
+{"id": "test-0170", "output": {"intent": "other", "sentiment": "negative", "order_id": "Aadha", "product_name": "par toor", "city": "Bachche", "amount_inr": 1200}}
+{"id": "test-0171", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara ORD-34260", "product_name": "Mother Dairy curd bilkul kharab haalat", "city": "Nasht", "amount_inr": 34260}}
+{"id": "test-0172", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "O85179", "product_name": "farm eggs", "city": "unknown", "amount_inr": 0}}
+{"id": "test-0173", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "Zara O40066", "product_name": "Baat tomatoes", "city": "Dehli", "amount_inr": 2767}}
+{"id": "test-0174", "output": {"intent": "other", "sentiment": "negative", "order_id": "ORD-56355", "product_name": "Harpic", "city": "Delhi", "amount_inr": 1911}}
+{"id": "test-0175", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "OD8003895", "product_name": "Zara OD8003895", "city": "Aurangabad", "amount_inr": 1000}}
+{"id": "test-0176", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "Zara O92536", "product_name": "Zara O92536", "city": "Main kaafi", "amount_inr": 240250}}
+{"id": "test-0177", "output": {"intent": "other", "sentiment": "negative", "order_id": "order_12345", "product_name": "lunch break", "city": "Maine", "amount_inr": 1200}}
+{"id": "test-0178", "output": {"intent": "other", "sentiment": "negative", "order_id": "75392", "product_name": "Vim bar", "city": "Ranchi", "amount_inr": 1200}}
+{"id": "test-0179", "output": {"intent": "other", "sentiment": "negative", "order_id": "NA", "product_name": "Aata", "city": "Raipur", "amount_inr": 1200}}
+{"id": "test-0180", "output": {"intent": "other", "sentiment": "negative", "order_id": "123456", "product_name": "Bread", "city": "Delhi", "amount_inr": 1200}}
+{"id": "test-0181", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD1760639", "product_name": "Aashirvaad atta 5kg", "city": "Raipur", "amount_inr": 100000}}
+{"id": "test-0182", "output": {"intent": "payment_issue", "sentiment": "negative", "order_id": "Zara SM013909", "product_name": "Zara SM013909", "city": "Mumbai", "amount_inr": 1822}}
+{"id": "test-0183", "output": {"intent": "other", "sentiment": "positive", "order_id": "NULL", "product_name": "NULL", "city": "NULL", "amount_inr": null}}
+{"id": "test-0184", "output": {"intent": "other", "sentiment": "positive", "order_id": "order_12345", "product_name": "lunch", "city": "Raipur", "amount_inr": 1200}}
+{"id": "test-0185", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD5490049", "product_name": "Mother Dairy curd", "city": "Delhi", "amount_inr": 587}}
+{"id": "test-0186", "output": {"intent": "other", "sentiment": "negative", "order_id": "N/A", "product_name": "poha", "city": "India", "amount_inr": 1000}}
+{"id": "test-0187", "output": {"intent": "other", "sentiment": "negative", "order_id": "Bachche subah ke nashte ka wait kar rahe the isi wajah se.", "product_name": "Bachche subah ke nashte ka wait kar rahe the isi wajah se.", "city": "Bachche subah ke nashte ka wait kar rahe the isi wajah se.", "amount_inr": 8}}
+{"id": "test-0188", "output": {"intent": "other", "sentiment": "negative", "order_id": "ORD-73163", "product_name": "not sooji", "city": "INDIA", "amount_inr": 73163}}
+{"id": "test-0189", "output": {"intent": "refund_status", "sentiment": "positive", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": 3779.5}}
+{"id": "test-0190", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2025-23826", "product_name": "sooji", "city": "india", "amount_inr": 259}}
+{"id": "test-0191", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "SM009792", "product_name": "Unknown", "city": "Unknown", "amount_inr": 0}}
+{"id": "test-0192", "output": {"intent": "other", "sentiment": "positive", "order_id": "N/A", "product_name": "N/A", "city": "N/A", "amount_inr": null}}
+{"id": "test-0193", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "61371", "product_name": "banana", "city": "mumbai", "amount_inr": 38025}}
+{"id": "test-0194", "output": {"intent": "other", "sentiment": "negative", "order_id": "ORD-5688", "product_name": "Dove soap", "city": "Bangalore", "amount_inr": 2591}}
+{"id": "test-0195", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "259", "product_name": "Dove Soap", "city": "Chandigarh", "amount_inr": 259}}
+{"id": "test-0196", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD4294988", "product_name": "notor dal", "city": "Chennai", "amount_inr": 0}}
+{"id": "test-0197", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "123456", "product_name": "manga", "city": "Mumbai", "amount_inr": 1500}}
+{"id": "test-0198", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "SM056448", "product_name": "unknown", "city": "unknown", "amount_inr": 365275}}
+{"id": "test-0199", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "5", "product_name": "logon", "city": "kolkata", "amount_inr": 5}}
+{"id": "test-0200", "output": {"intent": "other", "sentiment": "positive", "order_id": "ORDER_20231015", "product_name": "fresh vegetables", "city": "Hyderabad", "amount_inr": 1200}}
+{"id": "test-0201", "output": {"intent": "other", "sentiment": "positive", "order_id": "6-8", "product_name": "Maine 6-8 baje ka slot", "city": "Maine", "amount_inr": 100000}}
+{"id": "test-0202", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM-2026-9019", "product_name": "Harpic", "city": "Unknown", "amount_inr": 9019}}
+{"id": "test-0203", "output": {"intent": "other", "sentiment": "negative", "order_id": "57595", "product_name": "Special Dinner", "city": "New Delhi", "amount_inr": 57595}}
+{"id": "test-0204", "output": {"intent": "other", "sentiment": "negative", "order_id": "4,806", "product_name": "Tata Tea Gold", "city": "Mumbai", "amount_inr": 4806}}
+{"id": "test-0205", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "OD1877748", "product_name": "Vim bar", "city": "Hyderabad", "amount_inr": 112}}
+{"id": "test-0206", "output": {"intent": "wrong_item", "sentiment": "negative", "order_id": "OD9296429", "product_name": "Zara OD9296429", "city": "Bachche subah", "amount_inr": 5489}}
+{"id": "test-0207", "output": {"intent": "cancel_order", "sentiment": "positive", "order_id": "SM-2026-33109", "product_name": "App me order SM-2026-33109 dikh raha hai", "city": "Maine", "amount_inr": 33109}}
+{"id": "test-0208", "output": {"intent": "other", "sentiment": "positive", "order_id": "N/A", "product_name": "Bachche subah", "city": "N/A", "amount_inr": 0}}
+{"id": "test-0209", "output": {"intent": "other", "sentiment": "negative", "order_id": "O80120", "product_name": "baar paise", "city": "Lucknow", "amount_inr": 1509}}
+{"id": "test-0210", "output": {"intent": "other", "sentiment": "negative", "order_id": "SM054426", "product_name": "Vim bar", "city": "Unknown", "amount_inr": 6483}}
+{"id": "test-0211", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "OD7204416", "product_name": "Aashirvaad atta 5kg", "city": "Delhi", "amount_inr": 745}}
+{"id": "test-0212", "output": {"intent": "other", "sentiment": "negative", "order_id": "123456", "product_name": "Sabi Zari", "city": "Kolhapur", "amount_inr": 123456}}
+{"id": "test-0213", "output": {"intent": "other", "sentiment": "positive", "order_id": "SM-2025-29795", "product_name": "Nashik", "city": "Nashik", "amount_inr": 1942}}
+{"id": "test-0214", "output": {"intent": "other", "sentiment": "negative", "order_id": "Navi Mumbai 147", "product_name": "Navi Mumbai", "city": "Navi Mumbai", "amount_inr": 147}}
+{"id": "test-0215", "output": {"intent": "cancel_order", "sentiment": "negative", "order_id": "SM-2026-7733", "product_name": "lunch break", "city": "Maine", "amount_inr": 7733}}
+{"id": "test-0216", "output": {"intent": "other", "sentiment": "neutral", "order_id": "SM-2026-79079", "product_name": "unknown", "city": "unknown", "amount_inr": 2668}}
+{"id": "test-0217", "output": {"intent": "other", "sentiment": "negative", "order_id": "OD3159596", "product_name": "OD3159596", "city": "Delhi", "amount_inr": 1234567890}}
+{"id": "test-0218", "output": {"intent": "other", "sentiment": "negative", "order_id": "Zara ORD-21301", "product_name": "Zara", "city": "Bachche", "amount_inr": 21301}}
+{"id": "test-0219", "output": {"intent": "refund_status", "sentiment": "negative", "order_id": "ORD-13976", "product_name": "Amul Taaza milk", "city": "India", "amount_inr": 957}}
+{"id": "test-0220", "output": {"intent": "other", "sentiment": "negative", "order_id": "ORD-46335", "product_name": "Tata Tea Gold ki jagah dusra variant", "city": "Mumbai", "amount_inr": 5000}}

@@ -1,0 +1,93 @@
+{
+  "train": {
+    "rows": 1600,
+    "words_min_mean_max": [
+      30,
+      55.0,
+      105
+    ],
+    "hinglish_share": 0.416,
+    "intents": {
+      "late_delivery": 218,
+      "other": 190,
+      "damaged_item": 207,
+      "refund_status": 215,
+      "payment_issue": 209,
+      "cancel_order": 193,
+      "missing_item": 205,
+      "wrong_item": 163
+    },
+    "sentiments": {
+      "negative": 1025,
+      "neutral": 487,
+      "positive": 88
+    },
+    "null_rate": {
+      "order_id": 0.299,
+      "product_name": 0.476,
+      "city": 0.709,
+      "amount_inr": 0.639
+    }
+  },
+  "val": {
+    "rows": 220,
+    "words_min_mean_max": [
+      30,
+      53.6,
+      90
+    ],
+    "hinglish_share": 0.441,
+    "intents": {
+      "late_delivery": 27,
+      "missing_item": 24,
+      "damaged_item": 27,
+      "wrong_item": 30,
+      "other": 32,
+      "cancel_order": 30,
+      "refund_status": 23,
+      "payment_issue": 27
+    },
+    "sentiments": {
+      "negative": 145,
+      "neutral": 56,
+      "positive": 19
+    },
+    "null_rate": {
+      "order_id": 0.336,
+      "product_name": 0.509,
+      "city": 0.736,
+      "amount_inr": 0.7
+    }
+  },
+  "test": {
+    "rows": 220,
+    "words_min_mean_max": [
+      30,
+      52.6,
+      94
+    ],
+    "hinglish_share": 0.455,
+    "intents": {
+      "late_delivery": 26,
+      "payment_issue": 32,
+      "missing_item": 24,
+      "other": 29,
+      "cancel_order": 25,
+      "wrong_item": 31,
+      "damaged_item": 22,
+      "refund_status": 31
+    },
+    "sentiments": {
+      "neutral": 66,
+      "negative": 143,
+      "positive": 11
+    },
+    "null_rate": {
+      "order_id": 0.341,
+      "product_name": 0.545,
+      "city": 0.741,
+      "amount_inr": 0.65
+    }
+  },
+  "problems": []
+}
